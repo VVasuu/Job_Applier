@@ -1,0 +1,9 @@
+pdfplumber
+nltk
+scikit-learn
+langgraph
+pymupdf
+dotenv
+playwright
+pymongo
+google-generativeai

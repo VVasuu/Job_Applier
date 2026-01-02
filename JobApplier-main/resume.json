@@ -1,0 +1,31 @@
+{
+    "personal_info": {
+        "full_name": "John Doe",
+        "email": "john.doe@example.com",
+        "phone": "+1234567890",
+        "location": "City, State, Country"
+    },
+    "education": [
+        {
+            "degree": "Bachelor of Science in Computer Science",
+            "institution": "Example University",
+            "graduation_year": "2023",
+            "gpa": "3.8"
+        }
+    ],
+    "experience": [
+        {
+            "title": "Software Developer",
+            "company": "Example Corp",
+            "duration": "2021-2023",
+            "description": "Developed and maintained web applications using Python and JavaScript"
+        }
+    ],
+    "skills": [
+        "Python",
+        "JavaScript",
+        "HTML/CSS",
+        "SQL",
+        "Git"
+    ]
+} 
